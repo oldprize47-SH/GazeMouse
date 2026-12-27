@@ -32,11 +32,13 @@
 
 
 
-![프로젝트 목표: gaze-mouse-course-project](docs/goals/goal.png)
+<p align="center">
+  <img src="docs/results/target-grid.svg" width="92%" alt="눈 이미지를 수집할 때 제시한 화면 좌표">
+</p>
 
-
-
-<sub>AI 생성 개념도</sub>
+<p align="center">
+  <sub>촬영할 때 참가자가 바라보도록 제시한 위치입니다. 저장된 학습 라벨에서 동일한 좌표를 한 점으로 모았습니다.</sub>
+</p>
 
 
 
@@ -207,11 +209,13 @@ Use a normal webcam to move and click the mouse pointer with eye gaze, without d
 
 
 
-![Project goal: gaze-mouse-course-project](docs/goals/goal.png)
+<p align="center">
+  <img src="docs/results/target-grid.svg" width="92%" alt="Target positions from the training labels">
+</p>
 
-
-
-<sub>AI-generated concept illustration</sub>
+<p align="center">
+  <sub>The dots show where participants were asked to look during collection. Repeated target positions are plotted once.</sub>
+</p>
 
 
 
