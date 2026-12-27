@@ -64,7 +64,7 @@
 
 
 
-이 프로젝트는 정답 라벨이 있는 눈 이미지 수집, 학습된 시선 추정 모델, 보정과 마우스 조작 기능을 갖춘 실시간 인터페이스를 연결합니다. 박상헌은 데이터 수집과 전처리, 모델 구현과 학습, 보정, 포인터 이동과 클릭 동작, 성능 평가와 통합을 수행했습니다. 김선우는 프로젝트의 키보드 구성요소를 개발하고 발표 자료를 준비했습니다.
+박상헌은 눈 이미지 수집과 전처리, 시선 추정 모델 구현과 학습, 성능 평가를 맡았습니다. 김선우는 클릭 기능과 화면 키보드를 구현하고 발표 자료를 준비했습니다. 두 사람은 시선 추정 결과를 화면 좌표로 보정해 포인터를 움직이는 인터페이스를 완성했습니다.
 
 
 
@@ -239,7 +239,7 @@ This could serve as a starting point for hands-free pointer interaction and acce
 
 
 
-The project connects labelled eye-image collection, a learned gaze model and a live interface with calibration and mouse interaction. Sangheon Park carried out data collection and preprocessing, model implementation and training, calibration, pointer and click behaviour, and performance evaluation and integration. 김선우 developed the project's keyboard component and prepared the presentation materials.
+Sang-Heon Park collected and preprocessed eye images, then implemented, trained and evaluated the gaze estimation model. Sunwoo Kim implemented clicking and the on-screen keyboard and prepared the presentation materials. The team integrated gaze estimation, screen calibration and pointer movement in a single interface.
 
 
 
